@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- ══════════ PRIMARY SEO ══════════ -->
+  <title>Geo Advertising Platform | AI-Powered Location & Geo Targeting Ads | RadiusTarget</title>
+  <meta name="description" content="The #1 AI-powered geo advertising platform. Target customers by radius, geofence, ZIP code, or custom location boundary. Stop wasting ad spend on empty space — launch precise geo targeted ads in 60 seconds.">
+  <meta name="keywords" content="geo advertising, geo targeting, geo targeted ads, location-based advertising, geofencing advertising, radius targeting, hyperlocal advertising, local ad targeting, geotargeted marketing, AI geo advertising, location targeting Google Ads, Meta geo targeting, proximity advertising">
+  <meta name="author" content="RadiusTarget.com">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://geo-advertising.com/">
+  <meta name="theme-color" content="#F75C30">
+
+  <!-- ══════════ OPEN GRAPH ══════════ -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://geo-advertising.com/">
+  <meta property="og:title" content="Geo Advertising Platform | AI Location Targeting | RadiusTarget">
+  <meta property="og:description" content="Stop wasting 40% of your budget on poor geo targeting. RadiusTarget's AI delivers precise geo advertising campaigns down to 1-mile radii. Free to start.">
+  <meta property="og:image" content="https://www.radiustarget.com/static/assets/images/about/og-social-share.jpg">
+  <meta property="og:site_name" content="RadiusTarget — Geo Advertising">
+
+  <!-- ══════════ TWITTER ══════════ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://geo-advertising.com/">
+  <meta name="twitter:title" content="Geo Advertising Platform | AI-Powered Location Targeting">
+  <meta name="twitter:description" content="Stop wasting 40% of your budget on poor geo targeting. RadiusTarget delivers precise geo advertising campaigns down to 1-mile radii.">
+  <meta name="twitter:image" content="https://www.radiustarget.com/static/assets/images/about/og-social-share.jpg">
+
+  <!-- ══════════ SCHEMA: WebSite ══════════ -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Geo Advertising — RadiusTarget","alternateName":["geo-advertising.com","GeoAdvertising"],"url":"https://geo-advertising.com/"}</script>
+
+  <!-- ══════════ SCHEMA: SoftwareApplication ══════════ -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RadiusTarget","headline":"AI-Powered Geo Advertising & Location Targeting Platform","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/OnlineOnly"},"description":"RadiusTarget is an AI engine that powers precision geo advertising by converting broad city-level targeting into high-intent 1-mile radius clusters — for Google Ads, Meta Ads, and more.","featureList":["Radius geo targeting","Custom geofence advertising","ZIP code targeting","AI bid optimization","Multi-channel ad delivery","Real-time analytics","Foot traffic attribution","Competitor conquest geofencing"],"publisher":{"@type":"Organization","name":"RadiusTarget Inc.","url":"https://www.radiustarget.com"},"sameAs":["https://geo-advertising.com"]}</script>
+
+  <!-- ══════════ SCHEMA: FAQPage ══════════ -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is geo advertising?","acceptedAnswer":{"@type":"Answer","text":"Geo advertising is a digital marketing strategy that delivers ads to users based on their real-world geographic location. It uses radius targeting, geofencing, ZIP code segmentation, and DMA-level targeting to reach customers where they actually live and shop."}},{"@type":"Question","name":"How is geo targeting different from geo advertising?","acceptedAnswer":{"@type":"Answer","text":"Geo targeting is the technique of defining who sees your ads based on location. Geo advertising is the broader practice of running ad campaigns built around geographic precision. RadiusTarget combines both."}},{"@type":"Question","name":"What is the best geo advertising platform?","acceptedAnswer":{"@type":"Answer","text":"RadiusTarget is a leading AI-powered geo advertising platform that creates location-based ad campaigns using radius targeting, geofencing, and ZIP code segmentation with direct integration to Google Ads, Meta, and Microsoft Advertising."}},{"@type":"Question","name":"How does AI improve geo targeted ads?","acceptedAnswer":{"@type":"Answer","text":"AI analyzes location signals, conversion data, and audience behavior to identify the highest-value geographic clusters, then continuously optimizes bids and creatives in real time for maximum ROI."}},{"@type":"Question","name":"What is geofence advertising?","acceptedAnswer":{"@type":"Answer","text":"Geofence advertising draws a virtual boundary around a specific location and delivers ads to users who enter or have recently been inside that zone — one of the most precise forms of geo advertising available."}}]}</script>
+
+  <!-- ══════════ FONTS & DEPS ══════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans:  ['DM Sans', 'sans-serif'],
+            serif: ['DM Serif Display', 'serif'],
+          },
+          colors: {
+            primary:   '#2563EB',
+            secondary: '#F75C30',
+            accent:    '#10B981',
+            dark:      '#0F172A',
+            cream:     '#F9F9F9',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ═══ TOKENS — mirror RadiusTarget style.css ═══════════════ */
+    :root {
+      --brand:       #F75C30;
+      --brand-glow:  rgba(247,92,48,0.28);
+      --canvas:      #ffffff;
+      --canvas-2:    #F8F9FB;
+      --canvas-3:    #F1F4F8;
+      --border:      #E8EDF3;
+      --border-hi:   #D1D9E4;
+      --text-1:      #0F172A;
+      --text-2:      #475569;
+      --text-3:      #94A3B8;
+      --radius-lg:   20px;
+      --radius-xl:   28px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #ffffff;
+      color: #475569;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { font-family: 'DM Sans', sans-serif; color: #0F172A; letter-spacing: -0.03em; }
+    h2 { font-size: clamp(1.85rem, 3.2vw, 2.6rem); line-height: 1.1; font-weight: 700; }
+    h3 { font-size: 1.15rem; font-weight: 650; line-height: 1.35; }
+
+    /* ═══ HEADER ════════════════════════════════════════════════ */
+    header {
+      background: rgba(255,255,255,0.92) !important;
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      border-bottom: 1px solid #E8EDF3 !important;
+      box-shadow: 0 1px 0 rgba(15,23,42,.04);
+    }
+    .nav-cta {
+      background: #F75C30 !important;
+      color: #fff !important;
+      border-radius: 8px !important;
+      font-size: 0.8125rem !important;
+      font-weight: 600 !important;
+      padding: 0.5rem 1.15rem !important;
+      letter-spacing: -0.01em;
+      box-shadow: 0 2px 8px rgba(247,92,48,0.28) !important;
+      transition: all 0.2s ease !important;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 0.4rem;
+    }
+    .nav-cta:hover { background: #e04f25 !important; box-shadow: 0 4px 20px rgba(247,92,48,0.38) !important; transform: translateY(-1px) !important; }
+
+    /* ═══ SECTION LABEL pill ════════════════════════════════════ */
+    .section-label {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: #F75C30;
+      padding: 4px 11px;
+      background: rgba(247,92,48,0.07);
+      border: 1px solid rgba(247,92,48,0.18);
+      border-radius: 100px;
+      margin-bottom: 1.25rem;
+    }
+
+    /* ═══ HERO ══════════════════════════════════════════════════ */
+    .hero-section { background: #ffffff; position: relative; overflow: hidden; }
+    .hero-section::before {
+      content: ''; position: absolute; top: -10%; left: -5%;
+      width: 55%; height: 80%;
+      background: radial-gradient(ellipse at 30% 40%, rgba(247,92,48,0.055) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero-section::after {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, #d1d5db 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: radial-gradient(ellipse 70% 90% at 75% 50%, transparent 30%, black 100%);
+      opacity: 0.45; pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 12px 5px 7px; background: #fff;
+      border: 1px solid #E2E8F0; border-radius: 100px;
+      font-size: 0.78rem; font-weight: 500; color: #475569;
+      box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    }
+    .hero-badge .dot {
+      width: 7px; height: 7px; background: #F75C30; border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(247,92,48,0.18);
+      animation: pulse-dot 2.2s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(247,92,48,0.18); }
+      50%       { box-shadow: 0 0 0 6px rgba(247,92,48,0.06); }
+    }
+    .hero-h1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700; line-height: 1.06; letter-spacing: -0.04em; color: #0F172A;
+    }
+    .hero-h1 .accent { color: #F75C30; }
+    .hero-trust {
+      display: flex; align-items: center; gap: 1.25rem;
+      margin-top: 1.75rem; font-size: 0.8125rem; color: #6B7280;
+    }
+    .hero-trust span { display: flex; align-items: center; gap: 0.375rem; }
+    .hero-trust .fa-check { color: #F75C30; font-size: 0.625rem; }
+    .hero-stat-bar { border-top: 1px solid #F1F5F9; padding-top: 1.75rem; margin-top: 2.25rem; }
+    .hero-stat-value { font-size: 1.625rem; font-weight: 700; color: #0F172A; letter-spacing: -0.04em; line-height: 1; }
+    .hero-stat-label { font-size: 0.75rem; color: #94A3B8; margin-top: 3px; }
+    .hero-stat-divider { width: 1px; background: #E2E8F0; align-self: stretch; }
+
+    /* ═══ PRIMARY BUTTON ════════════════════════════════════════ */
+    .btn-primary {
+      background: #F75C30; color: #fff; border-radius: 10px; font-weight: 600;
+      font-size: 0.9375rem; padding: 0.8rem 1.75rem; border: none; letter-spacing: -0.01em;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06), 0 6px 24px rgba(247,92,48,0.32);
+      transition: background 0.18s ease, box-shadow 0.22s ease, transform 0.15s ease;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer;
+    }
+    .btn-primary:hover {
+      background: #e04f25; color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06), 0 10px 36px rgba(247,92,48,0.42);
+      transform: translateY(-2px); text-decoration: none;
+    }
+    .btn-secondary-outline {
+      background: #fff; color: #374151; border: 1px solid #D1D5DB; border-radius: 10px;
+      font-weight: 500; font-size: 0.9375rem; padding: 0.8rem 1.75rem; letter-spacing: -0.01em;
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+      transition: background 0.18s, border-color 0.18s, box-shadow 0.18s, transform 0.15s;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-secondary-outline:hover {
+      background: #F9FAFB; border-color: #9CA3AF; color: #111827;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08); transform: translateY(-2px); text-decoration: none;
+    }
+
+    /* ═══ REDIRECT CARD ═════════════════════════════════════════ */
+    .redirect-card {
+      background: #ffffff; border: 1px solid #E8EDF3; border-radius: 20px; padding: 2rem;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.03), 0 4px 6px rgba(0,0,0,0.04), 0 20px 60px rgba(0,0,0,0.08);
+      max-width: 400px; width: 100%;
+    }
+    .countdown-ring { position: relative; display: inline-flex; align-items: center; justify-content: center; }
+    .countdown-ring svg { transform: rotate(-90deg); }
+    .ring-track { fill: none; stroke: #F1F4F8; stroke-width: 3; }
+    .ring-fill  {
+      fill: none; stroke: #F75C30; stroke-width: 3; stroke-linecap: round;
+      stroke-dasharray: 188.5; stroke-dashoffset: 0;
+      transition: stroke-dashoffset 1s linear;
+      filter: drop-shadow(0 0 5px rgba(247,92,48,0.45));
+    }
+    .ring-number {
+      position: absolute; font-size: 1.75rem; font-weight: 700;
+      color: #0F172A; letter-spacing: -0.04em;
+    }
+    .btn-redirect {
+      display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%;
+      padding: 0.8rem 1.5rem; background: #F75C30; color: #fff; border: none; border-radius: 10px;
+      font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em;
+      text-decoration: none; cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06), 0 6px 24px rgba(247,92,48,0.32);
+      transition: background 0.18s ease, box-shadow 0.22s ease, transform 0.15s ease;
+    }
+    .btn-redirect:hover {
+      background: #e04f25; color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06), 0 10px 36px rgba(247,92,48,0.42);
+      transform: translateY(-2px); text-decoration: none;
+    }
+    .btn-redirect svg { transition: transform 0.2s; }
+    .btn-redirect:hover svg { transform: translateX(4px); }
+
+    /* ═══ INTEGRATIONS ══════════════════════════════════════════ */
+    .integrations-bar { background: #fff; border-top: 1px solid #E8EDF3; border-bottom: 1px solid #E8EDF3; }
+    .integration-chip { display: flex; align-items: center; gap: 8px; color: #94A3B8; font-size: 0.9rem; font-weight: 600; transition: color 0.2s; }
+    .integration-chip:hover { color: #475569; }
+
+    /* ═══ PROBLEM/SOLUTION ══════════════════════════════════════ */
+    .problem-card {
+      background: #fff; border: 1px solid #E8EDF3; border-radius: 20px; padding: 2.25rem;
+      box-shadow: 0 1px 3px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.04);
+    }
+    .solution-card {
+      background: #fff; border: 2px solid #F75C30; border-radius: 20px; padding: 2.25rem;
+      box-shadow: 0 0 0 4px rgba(247,92,48,0.06), 0 8px 32px rgba(247,92,48,0.10);
+      position: relative; overflow: hidden;
+    }
+    .solution-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(247,92,48,0.03) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .card-icon { width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1rem; margin-bottom: 1.25rem; }
+    .card-icon-bad  { background: #FEF2F2; color: #EF4444; }
+    .card-icon-good { background: rgba(247,92,48,0.10); color: #F75C30; }
+    .check-item { display: flex; align-items: flex-start; gap: 0.75rem; margin-top: 1rem; font-size: 0.9375rem; color: #475569; line-height: 1.55; }
+    .icon-bad  { color: #EF4444; margin-top: 2px; }
+    .icon-good { color: #F75C30; margin-top: 2px; }
+
+    /* ═══ FEATURE CARDS ═════════════════════════════════════════ */
+    .feature-card {
+      background: #fff; border: 1px solid #E8EDF3; border-radius: 18px; padding: 1.75rem;
+      box-shadow: 0 1px 3px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.04);
+      transition: box-shadow 0.25s, transform 0.25s, border-color 0.25s;
+    }
+    .feature-card:hover { box-shadow: 0 8px 40px rgba(15,23,42,.10); transform: translateY(-3px); border-color: rgba(247,92,48,0.3); }
+    .feature-icon {
+      width: 44px; height: 44px; background: rgba(247,92,48,0.08); border-radius: 12px;
+      display: flex; align-items: center; justify-content: center; color: #F75C30; font-size: 1.1rem; margin-bottom: 1rem;
+    }
+
+    /* ═══ USE CASE CARDS ════════════════════════════════════════ */
+    .use-case-card {
+      background: #F8F9FB; border: 1px solid #E8EDF3; border-radius: 16px; padding: 1.5rem 1.75rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .use-case-card:hover { border-color: rgba(247,92,48,0.35); transform: translateY(-2px); }
+
+    /* ═══ FAQ ════════════════════════════════════════════════════ */
+    .faq-item { border-top: 1px solid #E8EDF3; padding: 1.5rem 0; }
+    .faq-item:last-child { border-bottom: 1px solid #E8EDF3; }
+    .faq-item h3 { font-size: 0.9875rem; font-weight: 600; color: #0F172A; margin-bottom: 0.5rem; }
+    .faq-item p  { font-size: 0.875rem; color: #475569; line-height: 1.75; }
+
+    /* ═══ CTA SECTION ════════════════════════════════════════════ */
+    .cta-section { background: #F8F9FB; border-top: 1px solid #E8EDF3; border-bottom: 1px solid #E8EDF3; }
+    .cta-inner {
+      background: #fff; border: 1px solid #E8EDF3; border-radius: 28px; padding: 3.5rem 2.5rem;
+      box-shadow: 0 2px 8px rgba(15,23,42,.04), 0 20px 60px rgba(15,23,42,.06);
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .cta-inner::before {
+      content: ''; position: absolute; top: -40%; left: -20%; width: 60%; height: 100%;
+      background: radial-gradient(ellipse, rgba(247,92,48,0.05) 0%, transparent 70%); pointer-events: none;
+    }
+
+    /* ═══ ANIMATIONS ════════════════════════════════════════════ */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .anim-fade-up { animation: fadeUp 0.6s cubic-bezier(.16,.84,.44,1) both; }
+    .delay-1 { animation-delay: 0.10s; }
+    .delay-2 { animation-delay: 0.20s; }
+    .delay-3 { animation-delay: 0.32s; }
+    .delay-4 { animation-delay: 0.44s; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s cubic-bezier(.16,.84,.44,1), transform 0.6s cubic-bezier(.16,.84,.44,1); }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* ═══ TAILWIND OVERRIDES ════════════════════════════════════ */
+    .text-secondary { color: #F75C30 !important; }
+    .bg-secondary   { background: #F75C30 !important; }
+    .hover\:text-secondary:hover { color: #F75C30 !important; }
+    .hover\:bg-orange-50:hover   { background: #FFF4F0 !important; }
+    .hover\:bg-orange-600:hover  { background: #e04f25 !important; }
+
+    @media (max-width: 640px) {
+      h2 { font-size: 1.7rem; }
+      .cta-inner { padding: 2.5rem 1.25rem; }
+      .hero-trust { flex-wrap: wrap; gap: 0.75rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════ HEADER ══ -->
+  <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+
+        <a href="https://radiustarget.com" class="flex items-center gap-2" aria-label="RadiusTarget Home">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="#FFF4F0"/>
+            <path d="M16 7C12.13 7 9 10.13 9 14c0 5.25 7 11 7 11s7-5.75 7-11c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="#F75C30"/>
+          </svg>
+          <span class="font-bold text-xl tracking-tight" style="color:#0F172A; letter-spacing:-0.03em;">RadiusTarget</span>
+        </a>
+
+        <nav class="hidden md:flex space-x-8" aria-label="Main navigation">
+          <a href="#how-it-works" class="text-sm font-medium transition" style="color:#475569;" onmouseover="this.style.color='#0F172A'" onmouseout="this.style.color='#475569'">How it Works</a>
+          <a href="#features"     class="text-sm font-medium transition" style="color:#475569;" onmouseover="this.style.color='#0F172A'" onmouseout="this.style.color='#475569'">Features</a>
+          <a href="#use-cases"    class="text-sm font-medium transition" style="color:#475569;" onmouseover="this.style.color='#0F172A'" onmouseout="this.style.color='#475569'">Use Cases</a>
+          <a href="#faq"          class="text-sm font-medium transition" style="color:#475569;" onmouseover="this.style.color='#0F172A'" onmouseout="this.style.color='#475569'">FAQ</a>
+        </nav>
+
+        <a href="https://app.radiustarget.com/auth/register" class="nav-cta hidden md:inline-flex">
+          <i class="fa-solid fa-rocket text-xs"></i> Get Started Free
+        </a>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2" style="color:#6B7280;" aria-label="Toggle mobile menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden absolute w-full left-0 bg-white border-t shadow-lg" style="border-color:#E8EDF3;">
+      <nav class="px-4 pt-4 pb-6 space-y-2">
+        <a href="#how-it-works" class="block px-3 py-2 rounded-md text-base font-medium" style="color:#374151;" onmouseover="this.style.color='#F75C30';this.style.background='#FFF4F0'" onmouseout="this.style.color='#374151';this.style.background='transparent'">How it Works</a>
+        <a href="#features"     class="block px-3 py-2 rounded-md text-base font-medium" style="color:#374151;" onmouseover="this.style.color='#F75C30';this.style.background='#FFF4F0'" onmouseout="this.style.color='#374151';this.style.background='transparent'">Features</a>
+        <a href="#use-cases"    class="block px-3 py-2 rounded-md text-base font-medium" style="color:#374151;" onmouseover="this.style.color='#F75C30';this.style.background='#FFF4F0'" onmouseout="this.style.color='#374151';this.style.background='transparent'">Use Cases</a>
+        <a href="#faq"          class="block px-3 py-2 rounded-md text-base font-medium" style="color:#374151;" onmouseover="this.style.color='#F75C30';this.style.background='#FFF4F0'" onmouseout="this.style.color='#374151';this.style.background='transparent'">FAQ</a>
+        <a href="https://app.radiustarget.com/auth/register" class="block mt-3 text-center px-5 py-3 rounded-lg text-base font-semibold text-white" style="background:#F75C30;">
+          Get Started Free
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════════════════════════════════ HERO ══ -->
+    <section class="hero-section relative pt-32 pb-20 lg:pt-44 lg:pb-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="lg:grid lg:grid-cols-12 lg:gap-14 items-center">
+
+          <!-- Left: copy -->
+          <div class="lg:col-span-6 text-center lg:text-left mb-14 lg:mb-0">
+
+            <div class="hero-badge anim-fade-up mb-7">
+              <span class="dot"></span>
+              The AI Geo Advertising Platform
+            </div>
+
+            <h1 class="hero-h1 anim-fade-up delay-1 mb-6">
+              Geo Advertising That Hits <span class="accent">Exactly Where It Counts.</span>
+            </h1>
+
+            <p class="anim-fade-up delay-2 mb-9" style="font-size:1.0625rem; line-height:1.72; color:#4B5563; max-width:500px;">
+              Don't target whole cities. RadiusTarget's AI identifies precise geo targets — down to 1-mile radii — where your customers actually live, work, and convert.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start anim-fade-up delay-3">
+              <a href="https://app.radiustarget.com/auth/register" class="btn-primary">
+                Start Geo Targeting Free <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="https://radiustarget.com" class="btn-secondary-outline">
+                <i class="fa-solid fa-play" style="font-size:0.65rem; color:#9CA3AF;"></i> See RadiusTarget
+              </a>
+            </div>
+
+            <div class="hero-trust anim-fade-up delay-4 justify-center lg:justify-start">
+              <span><i class="fa-solid fa-check"></i> Google &amp; Meta Ads</span>
+              <span><i class="fa-solid fa-check"></i> Nationwide Coverage</span>
+              <span><i class="fa-solid fa-check"></i> Free to Start</span>
+            </div>
+
+            <div class="hero-stat-bar anim-fade-up delay-4">
+              <div class="flex gap-8 justify-center lg:justify-start">
+                <div class="text-center lg:text-left">
+                  <div class="hero-stat-value">40%</div>
+                  <div class="hero-stat-label">Ad budget saved avg.</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="text-center lg:text-left">
+                  <div class="hero-stat-value">1 mi</div>
+                  <div class="hero-stat-label">Min. radius precision</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="text-center lg:text-left">
+                  <div class="hero-stat-value">60s</div>
+                  <div class="hero-stat-label">Campaign setup</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: redirect card -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end anim-fade-up delay-2">
+            <div class="redirect-card">
+
+              <div class="text-center mb-5">
+                <div class="section-label" style="width:fit-content; margin:0 auto 0.75rem;">
+                  <i class="fa-solid fa-location-dot"></i> geo-advertising.com
+                </div>
+                <p class="text-sm leading-relaxed" style="color:#475569;">
+                  This domain is an official property of <strong style="color:#0F172A;font-weight:600;">RadiusTarget</strong> — the AI-powered geo advertising &amp; location targeting platform.
+                </p>
+              </div>
+
+              <!-- Countdown -->
+              <div class="flex flex-col items-center gap-3 py-5 border-t border-b" style="border-color:#F1F4F8;">
+                <div class="countdown-ring" aria-live="polite" aria-label="Redirecting">
+                  <svg width="80" height="80" viewBox="0 0 80 80">
+                    <circle class="ring-track" cx="40" cy="40" r="30"/>
+                    <circle class="ring-fill"  cx="40" cy="40" r="30" id="ring-fill"/>
+                  </svg>
+                  <span class="ring-number" id="countdown-num">8</span>
+                </div>
+                <p class="text-xs font-semibold uppercase tracking-widest" style="color:#94A3B8; letter-spacing:0.12em;">Redirecting to radiustarget.com</p>
+              </div>
+
+              <div class="mt-5 space-y-3">
+                <a class="btn-redirect" href="https://radiustarget.com">
+                  Go to RadiusTarget Now
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <p class="text-center text-xs" style="color:#94A3B8;">Google Ads · Meta Ads · Microsoft Ads</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════ INTEGRATIONS BAR ══ -->
+    <section class="integrations-bar py-8">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="text-sm font-medium uppercase tracking-widest mb-6" style="color:#94A3B8;">Geo Advertising Across All Major Platforms</p>
+        <div class="flex justify-center items-center gap-10 md:gap-20 flex-wrap">
+          <div class="integration-chip"><i class="fa-brands fa-google text-xl"></i> Google Ads</div>
+          <div class="integration-chip"><i class="fa-brands fa-meta text-xl"></i> Meta Ads</div>
+          <div class="integration-chip"><i class="fa-brands fa-microsoft text-xl"></i> Microsoft Ads</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ PROBLEM / SOLUTION ══ -->
+    <section class="py-28" style="background:#ffffff;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <div class="section-label"><i class="fa-solid fa-bolt"></i> The Problem</div>
+          <h2 class="mb-4">Why Broad Geo Targeting Bleeds Budget</h2>
+          <p style="color:#475569; font-size:1.0625rem; line-height:1.7;">
+            Most platforms let you target a city or ZIP code — but up to <strong style="color:#0F172A;">40% of that area</strong> has zero intent for your product. Precision geo advertising changes everything.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 items-stretch max-w-4xl mx-auto">
+          <article class="problem-card reveal reveal-delay-1">
+            <div class="card-icon card-icon-bad"><i class="fa-solid fa-xmark"></i></div>
+            <h3 class="text-xl font-bold mb-4" style="color:#475569;">Old-School Geo Targeting</h3>
+            <ul>
+              <li class="check-item"><i class="fa-solid fa-circle-minus icon-bad"></i><span>Targeting entire cities or broad ZIP codes</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-minus icon-bad"></i><span>Paying for impressions in industrial zones, parks &amp; bodies of water</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-minus icon-bad"></i><span>Manual, guesswork-driven geo advertising setup</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-minus icon-bad"></i><span>No insight into which geo zones actually convert</span></li>
+            </ul>
+          </article>
+
+          <article class="solution-card reveal reveal-delay-2">
+            <div class="card-icon card-icon-good"><i class="fa-solid fa-check"></i></div>
+            <h3 class="text-xl font-bold mb-4" style="color:#0F172A;">AI Geo Advertising with RadiusTarget</h3>
+            <ul>
+              <li class="check-item"><i class="fa-solid fa-circle-check icon-good"></i><span>Precise 1–5 mile radii around high-intent areas</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-check icon-good"></i><span>AI-identified geo targets based on lifestyle &amp; behavioral data</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-check icon-good"></i><span>One-click export to Google Ads, Meta &amp; Microsoft</span></li>
+              <li class="check-item"><i class="fa-solid fa-circle-check icon-good"></i><span>Real-time analytics with foot-traffic attribution</span></li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════ HOW IT WORKS ══ -->
+    <section id="how-it-works" class="py-28" style="background:#F8F9FB;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <div class="section-label"><i class="fa-solid fa-gears"></i> Process</div>
+          <h2 class="mb-4">How AI Geo Advertising Works</h2>
+          <p style="color:#475569; font-size:1.0625rem;">From business address to live geo targeted ads — in under 60 seconds.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <article class="feature-card reveal reveal-delay-1 text-center">
+            <div class="feature-icon mx-auto"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+            <div class="text-xs font-bold uppercase tracking-widest mb-2" style="color:#F75C30; letter-spacing:0.1em;">Step 01</div>
+            <h3 class="mb-3">Enter Your Business &amp; Target Area</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Tell RadiusTarget where you operate. The AI analyzes surrounding geography, demographics, and competitor locations instantly.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2 text-center">
+            <div class="feature-icon mx-auto"><i class="fa-solid fa-brain"></i></div>
+            <div class="text-xs font-bold uppercase tracking-widest mb-2" style="color:#F75C30; letter-spacing:0.1em;">Step 02</div>
+            <h3 class="mb-3">AI Generates Precision Geo Targets</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">The AI engine slices your market into high-intent 1-mile radius clusters — automatically eliminating low-value geo zones.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3 text-center">
+            <div class="feature-icon mx-auto"><i class="fa-solid fa-rocket"></i></div>
+            <div class="text-xs font-bold uppercase tracking-widest mb-2" style="color:#F75C30; letter-spacing:0.1em;">Step 03</div>
+            <h3 class="mb-3">Launch Geo Targeted Ads Instantly</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Export geo advertising targets to Google, Meta, or Microsoft in one click. Your location-based campaign goes live immediately.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════ FEATURES ══ -->
+    <section id="features" class="py-28" style="background:#ffffff;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <div class="section-label"><i class="fa-solid fa-stars"></i> Features</div>
+          <h2 class="mb-4">Everything You Need for Precision <span class="text-secondary">Geo Advertising</span></h2>
+          <p style="color:#475569; font-size:1.0625rem;">Built for performance marketers who demand location accuracy and measurable results.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon"><i class="fa-solid fa-circle-dot"></i></div>
+            <h3 class="mb-2">Radius Geo Targeting</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Define circular targeting zones from 1 to 50 miles. AI recommends the optimal radius for your business category and audience density.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon"><i class="fa-solid fa-draw-polygon"></i></div>
+            <h3 class="mb-2">Custom Geofence Advertising</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Draw any polygon boundary — neighborhoods, shopping centers, event venues. Serve geo targeted ads only inside your fence.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3 class="mb-2">ZIP Code Targeting</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Target or exclude specific ZIP codes. Layer AI geo scores to focus spend automatically on the highest-converting postal zones.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon"><i class="fa-solid fa-crosshairs"></i></div>
+            <h3 class="mb-2">Competitor Conquest Geofencing</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Geofence rival locations and serve your ads to shoppers visiting competitors — one of the most effective geo advertising tactics available.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon"><i class="fa-solid fa-chart-mixed"></i></div>
+            <h3 class="mb-2">Real-Time Geo Analytics</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Heatmaps, radius-level CTR breakdowns, and foot-traffic attribution. See exactly which geo zones are driving ROI.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon"><i class="fa-solid fa-plug"></i></div>
+            <h3 class="mb-2">One-Click Ad Platform Export</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Push geo targets directly to Google Ads, Meta Ads Manager, and Microsoft Advertising — no manual coordinate entry required.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════ USE CASES ══ -->
+    <section id="use-cases" class="py-28" style="background:#F8F9FB;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <div class="section-label"><i class="fa-solid fa-briefcase"></i> Use Cases</div>
+          <h2 class="mb-4">Who Uses Geo Advertising?</h2>
+          <p style="color:#475569; font-size:1.0625rem;">Location-based advertising drives results across virtually every industry with a local customer base.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="use-case-card reveal reveal-delay-1">
+            <div class="text-2xl mb-3">🏪</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Retail &amp; E-commerce</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Drive in-store foot traffic and local sales with radius-based geo targeted ads around your storefronts and fulfillment areas.</p>
+          </article>
+          <article class="use-case-card reveal reveal-delay-2">
+            <div class="text-2xl mb-3">🍽️</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Restaurants &amp; Food Delivery</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Reach hungry customers within your delivery radius or walking distance at exactly the times they're ready to order.</p>
+          </article>
+          <article class="use-case-card reveal reveal-delay-3">
+            <div class="text-2xl mb-3">🏠</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Real Estate</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Geofence open houses, new developments, and competing listings to reach active buyers with hyper-local property ads.</p>
+          </article>
+          <article class="use-case-card reveal reveal-delay-1">
+            <div class="text-2xl mb-3">🚗</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Auto Dealerships</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Conquest-geofence competing lots and serve geo advertising to in-market shoppers the moment they visit a rival dealership.</p>
+          </article>
+          <article class="use-case-card reveal reveal-delay-2">
+            <div class="text-2xl mb-3">🏥</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Healthcare &amp; Services</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Reach patients near your clinic or urgent care with compliant location-based advertising that respects privacy requirements.</p>
+          </article>
+          <article class="use-case-card reveal reveal-delay-3">
+            <div class="text-2xl mb-3">🎪</div>
+            <h3 class="text-base font-bold mb-2" style="color:#0F172A;">Events &amp; Entertainment</h3>
+            <p class="text-sm leading-relaxed" style="color:#475569;">Promote events to people near your venue, arriving at airports, or staying in nearby hotels — with time-triggered geo ads.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ FAQ ══ -->
+    <section id="faq" class="py-28" style="background:#ffffff;">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 reveal">
+          <div class="section-label"><i class="fa-solid fa-circle-question"></i> FAQ</div>
+          <h2 class="mb-4">Geo Advertising — Common Questions</h2>
+          <p style="color:#475569; font-size:1.0625rem;">Everything you need to know about location-based advertising with RadiusTarget.</p>
+        </div>
+
+        <div class="reveal" itemscope itemtype="https://schema.org/FAQPage">
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">What is geo advertising?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Geo advertising is a digital marketing strategy that delivers ads to users based on their real-world geographic location. It uses radius targeting, geofencing, and ZIP code segmentation to reach customers where they actually live and shop — reducing wasted impressions and increasing campaign ROI significantly.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">How is geo targeting different from geo advertising?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Geo targeting is the technique — defining who sees your ad based on location. Geo advertising is the full practice of running ad campaigns built around geographic precision. RadiusTarget does both: the AI identifies the highest-intent geographic clusters, then delivers geo targeted ads across Google Ads, Meta, and Microsoft Advertising.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">How does AI improve geo targeted ads?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">AI-powered geo advertising platforms analyze location signals, conversion history, and audience behavior to automatically identify the highest-value geographic clusters — then continuously optimize bids and creative rotation in real time, without manual guesswork or spreadsheet analysis.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">What is geofence advertising?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Geofence advertising draws a virtual boundary around a specific location — a store, event venue, competitor site, or neighborhood — and delivers ads to users who enter or have recently been inside that zone. It's one of the most precise forms of geo advertising available.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">Does RadiusTarget work with Google Ads and Meta geo targeting?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Yes. RadiusTarget integrates directly with Google Ads, Meta Ads Manager, and Microsoft Advertising. Once the AI builds your geo targeting clusters, you export them to your chosen platform in one click — no manual coordinate entry or location list building required.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <h3 itemprop="name">How much does geo advertising cost with RadiusTarget?</h3>
+            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">RadiusTarget offers a free tier so you can start geo advertising immediately with no upfront cost. Paid plans unlock advanced AI geo optimization, multi-location campaign management, foot-traffic attribution, and priority support. Visit radiustarget.com for current pricing details.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════ CTA ══ -->
+    <section class="cta-section py-24">
+      <div class="max-w-3xl mx-auto px-4">
+        <div class="cta-inner reveal">
+          <div class="section-label" style="width:fit-content; margin: 0 auto 1.5rem;">
+            <i class="fa-solid fa-location-dot"></i> Start Geo Advertising Today
+          </div>
+          <h2 class="mb-5">Ready to Target Where Your Customers Actually Are?</h2>
+          <p class="mb-8" style="color:#475569; font-size:1.0625rem; line-height:1.72; max-width:520px; margin-left:auto; margin-right:auto;">
+            Join 100+ marketers using RadiusTarget's AI geo advertising platform to cut wasted ad spend and drive measurable results with precision location targeting.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="https://app.radiustarget.com/auth/register" class="btn-primary justify-center">
+              Get Started for Free <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://cal.com/radiustarget-sdfkbe/radiustarget-demo-use-case-review" class="btn-secondary-outline justify-center">
+              <i class="fa-regular fa-calendar-check"></i> Book a Demo
+            </a>
+          </div>
+          <p class="text-xs mt-5" style="color:#94A3B8;">No credit card required · Free geo targeting analysis included</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════ FOOTER ══ -->
+  <footer class="bg-white border-t pt-12 pb-8" style="border-color:#E8EDF3;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+        <div class="flex items-center gap-2">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="#FFF4F0"/>
+            <path d="M16 7C12.13 7 9 10.13 9 14c0 5.25 7 11 7 11s7-5.75 7-11c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="#F75C30"/>
+          </svg>
+          <span class="font-bold text-lg" style="color:#0F172A;">RadiusTarget</span>
+        </div>
+
+        <p class="text-sm" style="color:#6B7280;">
+          &copy; 2026 <a href="https://radiustarget.com" style="color:#6B7280;" onmouseover="this.style.color='#F75C30'" onmouseout="this.style.color='#6B7280'">RadiusTarget.com</a> ·
+          geo-advertising.com is an official domain of RadiusTarget
+        </p>
+
+        <div class="flex space-x-6">
+          <a href="https://x.com/radiustarget"                    style="color:#9CA3AF;" onmouseover="this.style.color='#F75C30'" onmouseout="this.style.color='#9CA3AF'" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.linkedin.com/company/radiustarget" style="color:#9CA3AF;" onmouseover="this.style.color='#F75C30'" onmouseout="this.style.color='#9CA3AF'" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════ SCRIPTS ══ -->
+  <script>
+    /* Mobile menu */
+    document.getElementById('mobile-menu-btn').addEventListener('click', function () {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    /* Redirect countdown */
+    const TOTAL = 8;
+    const CIRC  = 188.5; /* circumference = 2π × 30 */
+    const ring  = document.getElementById('ring-fill');
+    const numEl = document.getElementById('countdown-num');
+    let   secs  = TOTAL;
+
+    function tick() {
+      secs--;
+      numEl.textContent = secs;
+      ring.style.strokeDashoffset = CIRC * (1 - secs / TOTAL);
+      if (secs <= 0) {
+        window.location.href = 'https://radiustarget.com';
+      } else {
+        setTimeout(tick, 1000);
+      }
+    }
+    setTimeout(tick, 1000);
+
+    /* Scroll-reveal */
+    (function () {
+      var els      = document.querySelectorAll('.reveal');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+        });
+      }, { threshold: 0.1 });
+      els.forEach(function (el) { observer.observe(el); });
+    })();
+  </script>
+
+</body>
+</html>
